@@ -25,3 +25,4 @@ Area Jawa Timur
 kebutuhan Tools
  - Splicer
 
+Pendataan CLient Per ODP di setiap POP yang akan di pegang Oleh Kepala Area
